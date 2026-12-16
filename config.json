@@ -1,0 +1,141 @@
+{
+  "channel_fallback": "📺 Cek Zen TV",
+  "channel_map": {
+    "AFC Champions League": "RCTI / Vision+",
+    "AFF Championship": "RCTI / Vision+",
+    "ASEAN Championship": "RCTI / Vision+",
+    "All England": "TVRI / Vidio",
+    "BRI Super League": "Indosiar / Vidio",
+    "BWF": "TVRI / Vidio",
+    "Boxing": "TVRI / Vidio",
+    "Bundesliga": "Mola / Vision+",
+    "English Premier League": "Vidio / Champions TV",
+    "EuroLeague": "Vidio",
+    "F1": "beIN Sports",
+    "FIFA World Cup": "TVRI / Vidio",
+    "Formula 1": "beIN Sports",
+    "Formula One": "beIN Sports",
+    "French Ligue 1": "beIN Sports / Vision+",
+    "German Bundesliga": "Mola / Vision+",
+    "IBL Indonesia": "Vidio",
+    "Indonesia Masters": "TVRI / Vidio",
+    "Indonesia Open": "TVRI / Vidio",
+    "Indonesian Basketball League": "Vidio",
+    "Indonesian Super League": "Indosiar / Vidio",
+    "Italian Serie A": "beIN Sports / Vision+",
+    "La Liga": "beIN Sports / Vision+",
+    "Liga 1": "Indosiar / Vidio",
+    "Liga 2 Indonesia": "Indosiar / Vidio",
+    "Ligue 1": "beIN Sports / Vision+",
+    "MotoGP": "Trans7 / Transvision",
+    "NBA": "Vidio / NBA TV",
+    "ONE Championship": "Vidio",
+    "Premier League": "Vidio / Champions TV",
+    "Proliga": "Moji / Vidio",
+    "Serie A": "beIN Sports / Vision+",
+    "Spanish La Liga": "beIN Sports / Vision+",
+    "Sudirman Cup": "TVRI / Vidio",
+    "Thomas Cup": "TVRI / Vidio",
+    "UEFA Champions League": "beIN Sports / Vidio / SCTV",
+    "UEFA Conference League": "beIN Sports / Vidio",
+    "UEFA Europa League": "beIN Sports / Vidio / SCTV",
+    "UFC": "Mola / Vidio",
+    "Uber Cup": "TVRI / Vidio",
+    "VNL": "Vidio",
+    "Volleyball Nations League": "Vidio",
+    "ASEAN Club Championship": "RCTI / Vision+"
+  },
+  "footer": "📺 Nonton di Zen TV",
+  "sports": [
+    {
+      "api_name": "Soccer",
+      "emoji": "⚽",
+      "label": "BOLA",
+      "leagues": [
+        "Indonesian Super League",
+        "Liga 1",
+        "BRI Super League",
+        "Liga 2 Indonesia",
+        "English Premier League",
+        "Premier League",
+        "Spanish La Liga",
+        "La Liga",
+        "Italian Serie A",
+        "Serie A",
+        "German Bundesliga",
+        "Bundesliga",
+        "French Ligue 1",
+        "Ligue 1",
+        "UEFA Champions League",
+        "UEFA Europa League",
+        "UEFA Conference League",
+        "FIFA World Cup",
+        "AFC Champions League",
+        "ASEAN Championship",
+        "AFF Championship",
+        "ASEAN Club Championship"
+      ]
+    },
+    {
+      "api_name": "Basketball",
+      "emoji": "🏀",
+      "label": "BASKET",
+      "leagues": [
+        "NBA",
+        "Indonesian Basketball League",
+        "IBL Indonesia",
+        "EuroLeague"
+      ]
+    },
+    {
+      "api_name": "Fighting",
+      "emoji": "🥊",
+      "label": "TINJU / MMA",
+      "leagues": [
+        "UFC",
+        "ONE Championship",
+        "Boxing",
+        "WBC",
+        "WBA",
+        "IBF",
+        "WBO"
+      ]
+    },
+    {
+      "api_name": "Motorsport",
+      "emoji": "🏍️",
+      "label": "BALAP",
+      "leagues": [
+        "MotoGP",
+        "Formula 1",
+        "Formula One",
+        "F1"
+      ]
+    },
+    {
+      "api_name": "Badminton",
+      "emoji": "🏸",
+      "label": "BADMINTON",
+      "leagues": [
+        "BWF",
+        "Indonesia Open",
+        "Indonesia Masters",
+        "All England",
+        "Thomas Cup",
+        "Uber Cup",
+        "Sudirman Cup"
+      ]
+    },
+    {
+      "api_name": "Volleyball",
+      "emoji": "🏐",
+      "label": "VOLI",
+      "leagues": [
+        "Proliga",
+        "Volleyball Nations League",
+        "VNL"
+      ]
+    }
+  ],
+  "timezone": "Asia/Jakarta"
+}
